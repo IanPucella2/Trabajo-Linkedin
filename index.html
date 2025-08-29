@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobConnect - Portal de Empleos</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- actualizada ruta del CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <h1>JobConnect</h1>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">Inicio</a>
+                <a href="profile.html" class="nav-link" id="profileLink" style="display: none;">Mi Perfil</a>
+                <a href="login.html" class="nav-link" id="loginLink">Iniciar Sesión</a>
+                <a href="register.html" class="nav-link" id="registerLink">Registrarse</a>
+                <button class="nav-link logout-btn" id="logoutBtn" onclick="cerrarSesion()" style="display: none;">Cerrar Sesión</button>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="hero-section">
+            <div class="container">
+                <h2>Encuentra tu próximo empleo</h2>
+                <p>Conecta con las mejores oportunidades laborales</p>
+                <div class="search-bar">
+                    <input type="text" id="searchInput" placeholder="Buscar empleos...">
+                    <button onclick="buscarEmpleos()">Buscar</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="stats-section">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <h3 id="totalJobs">0</h3>
+                        <p>Empleos Activos</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>500+</h3>
+                        <p>Empresas</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>10k+</h3>
+                        <p>Candidatos</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="jobs-section">
+            <div class="container">
+                <h2>Empleos Disponibles</h2>
+                <div class="jobs-grid" id="jobsGrid">
+                    <!-- Los empleos se cargarán aquí -->
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- actualizada ruta del JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
